@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vistello – Mode & Schmuck</title>
+    <meta name="description" content="Vistello – Online-Shop für Damenmode & Schmuck" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" data-route="home">Vistello</a>
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <a href="#" data-route="home">Home</a>
+          <a href="#" data-route="shop">Shop</a>
+          <a href="#" data-route="about">Über uns</a>
+          <button id="cartButton" class="cart-button" aria-label="Warenkorb öffnen">
+            🛒 <span id="cartCount" class="badge">0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app" class="container">
+      <!-- Inhalte werden von JS gerendert -->
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Vistello. Alle Rechte vorbehalten.</p>
+        <div class="footer-links">
+          <a href="#" data-route="imprint">Impressum</a>
+          <a href="#" data-route="privacy">Datenschutz</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <aside id="cartDrawer" class="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2 id="drawerTitle">Dein Warenkorb</h2>
+          <button id="drawerClose" class="icon-button" aria-label="Warenkorb schließen">✕</button>
+        </div>
+        <div id="cartItems" class="drawer-content" role="region" aria-live="polite"></div>
+        <div class="drawer-footer">
+          <div class="totals">
+            <span>Zwischensumme:</span>
+            <strong id="cartSubtotal">0,00 €</strong>
+          </div>
+          <button id="checkoutBtn" class="primary">Zur Kasse</button>
+        </div>
+      </div>
+      <div id="drawerBackdrop" class="drawer-backdrop" tabindex="-1"></div>
+    </aside>
+
+    <script src="js/app.js" type="module"></script>
+  </body>
+</html>

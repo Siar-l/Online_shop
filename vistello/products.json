@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Minimalistisches Armband",
+    "category": "Schmuck",
+    "price": 19.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 2,
+    "title": "Goldene Creolen",
+    "category": "Schmuck",
+    "price": 24.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 3,
+    "title": "Sommerkleid Pastell",
+    "category": "Kleidung",
+    "price": 44.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 4,
+    "title": "Seidenbluse",
+    "category": "Kleidung",
+    "price": 59.0,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 5,
+    "title": "Statement-Kette",
+    "category": "Schmuck",
+    "price": 29.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 6,
+    "title": "High-Waist Jeans",
+    "category": "Kleidung",
+    "price": 49.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 7,
+    "title": "Strick-Cardigan",
+    "category": "Kleidung",
+    "price": 54.9,
+    "image": "assets/placeholder.png"
+  },
+  {
+    "id": 8,
+    "title": "Perlenohrringe",
+    "category": "Schmuck",
+    "price": 21.9,
+    "image": "assets/placeholder.png"
+  }
+]
